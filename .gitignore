@@ -1,0 +1,9 @@
+
+target/
+dbt_packages/
+logs/
+.env
+.venv/
+data/
+*.csv.gz
+*.parquet
